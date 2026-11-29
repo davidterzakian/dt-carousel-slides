@@ -11418,9 +11418,35 @@
    "reviewed": false,
    "use": true,
    "used_on": []
+  },
+  {
+   "id": "c-203930415",
+   "file": "photos/c-203930415-7bff02c932.jpg",
+   "title": "Panorama de la zone d’aménagement écologique particulière (ZAEP) Pont Louis-Bisson, sur l'île Jésus, Québec, Canada",
+   "description": "Panorama de la zone d’aménagement écologique particulière (ZAEP) Pont Louis-Bisson, sur l'île Jésus, Québec, Canada. La zone d’aménagement écologique particulière (ZAEP) Pont Louis-Bisson est un milieu naturel situé dans le quartier Chomedey, à Laval, sur la rive nord de la rivière des Prairies, en ",
+   "sectors": [
+    "Chomedey"
+   ],
+   "landmarks": [
+    "Rivière des Prairies",
+    "Île Jésus"
+   ],
+   "orientation": "landscape",
+   "width": 1600,
+   "height": 683,
+   "author": "Maxime Laterreur",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "Wikimedia Commons",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Panorama_de_la_zone_d%E2%80%99am%C3%A9nagement_%C3%A9cologique_particuli%C3%A8re_(ZAEP)_Pont_Louis-Bisson,_sur_l%27%C3%AEle_J%C3%A9sus,_Qu%C3%A9bec,_Canada.jpg",
+   "credit": "Photo: Maxime Laterreur, CC BY 4.0, via Wikimedia Commons",
+   "attribution_required": true,
+   "reviewed": false,
+   "use": true,
+   "used_on": []
   }
  ],
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "blocked": [
   "https://commons.wikimedia.org/wiki/File:60030-Auteuil-Hydro.jpeg",
   "https://commons.wikimedia.org/wiki/File:Auteuil_(Oise)_01.JPG",
