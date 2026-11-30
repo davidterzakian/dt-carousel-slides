@@ -71,3 +71,7 @@ Auteuil Laval rue résidentielle
 
 STL bus Laval terminus Montmorency
 OPUS card Laval ticket office
+
+Laval duplex triplex exterior street
+Sainte-Rose Laval boulevard Sainte-Rose
+Centropolis Laval
