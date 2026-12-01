@@ -75,3 +75,7 @@ OPUS card Laval ticket office
 Laval duplex triplex exterior street
 Sainte-Rose Laval boulevard Sainte-Rose
 Centropolis Laval
+
+Laval-Ouest residential street
+Fabreville residential street winter
+Duvernay residential street Laval
