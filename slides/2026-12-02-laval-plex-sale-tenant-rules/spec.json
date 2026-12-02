@@ -1,0 +1,167 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL SELLER GUIDE",
+   "badge": "5 rules",
+   "icons": [
+    "building",
+    "key",
+    "file",
+    "clock",
+    "shield"
+   ],
+   "title": "Selling a Laval plex with tenants? 5 rules first.",
+   "sub": "What the law says before you list, from Pont-Viau to Laval-des-Rapides.",
+   "photo": {
+    "file": "photos/c-33511630-4940d698f8.jpg",
+    "credit": "Pont Viau from boul. des Prairies, Pont-Viau · Photo: Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 55%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "The leases come with the building.",
+   "numeral": "01",
+   "photo": {
+    "file": "photos/c-50214261-cc831e573e.jpg",
+    "credit": "Pont Viau over Rivière des Prairies · Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
+    "position": "center 40%"
+   },
+   "cards": [
+    {
+     "icon": "key",
+     "title": "Leases transfer",
+     "sub": "New owner, same leases"
+    },
+    {
+     "icon": "file",
+     "title": "Same terms",
+     "sub": "Buyer can't change them"
+    },
+    {
+     "icon": "percent",
+     "title": "Rent changes",
+     "sub": "Only at lease renewal"
+    }
+   ],
+   "body": "Your tenants stay. The buyer steps into your shoes, with the same leases and the same terms.",
+   "source": "Per TAL, Dec 2024 + OACIQ, 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Showings need 24 hours' notice.",
+   "numeral": "02",
+   "chips": [
+    {
+     "icon": "clock",
+     "label": "24 h notice"
+    },
+    {
+     "icon": "sun",
+     "label": "9 am to 9 pm"
+    },
+    {
+     "icon": "message",
+     "label": "Verbal or written"
+    },
+    {
+     "icon": "users",
+     "label": "Every visit"
+    }
+   ],
+   "body": "Tenants can ask that you or your broker be there for each buyer visit. Plan showings with them.",
+   "source": "Per TAL + Éducaloi, 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "RULE 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "A buyer can't just move in.",
+   "numeral": "03",
+   "timeline": [
+    "Sale is final",
+    "Notice: 6 months",
+    "Reply: 1 month"
+   ],
+   "body": "Only the new owner sends the notice, after the sale is final, at least 6 months before the lease ends.",
+   "source": "Per TAL, 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "No evictions to split or enlarge.",
+   "numeral": "04",
+   "banner": {
+    "icon": "shield",
+    "text": "Moratorium since June 6, 2024, until 2027"
+   },
+   "body": "No tenant can be evicted to subdivide, enlarge or change a unit's use. Investor buyers will ask.",
+   "source": "Per Québec.ca, Aug 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Know your Laval plex numbers.",
+   "numeral": "05",
+   "bars": {
+    "icon": "chart",
+    "label": "PLEX MEDIAN PRICE (2–5 UNITS)",
+    "rows": [
+     {
+      "label": "Laval · Q3 2026",
+      "value": "$890K",
+      "pct": 0.937
+     },
+     {
+      "label": "Laval-des-Rapides*",
+      "value": "$878K",
+      "pct": 0.925
+     },
+     {
+      "label": "Pont-Viau*",
+      "value": "$803K",
+      "pct": 0.845
+     }
+    ]
+   },
+   "body": "Laval plexes took **58 days** on average to sell in Q3 2026. Have leases and rents ready early.",
+   "source": "Per Centris, Q3 2026 (*last 4 quarters)"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Selling a Laval plex? Let's talk it through.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "I'll give it to you straight, no arrogance, no fluff.",
+   "save": "Save this for your plex sale"
+  }
+ ]
+}
