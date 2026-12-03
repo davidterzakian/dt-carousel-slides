@@ -1,0 +1,142 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL RELOCATION GUIDE",
+   "badge": "5 facts",
+   "icons": [
+    "landmark",
+    "pin",
+    "home",
+    "waves",
+    "star"
+   ],
+   "title": "Laval was once 14 towns. Here's the story.",
+   "sub": "Why locals say Sainte-Rose or Chomedey, not just Laval.",
+   "photo": {
+    "file": "photos/c-21497152-c52a7964f9.jpg",
+    "credit": "Église Saint-Vincent-de-Paul, Saint-Vincent-de-Paul · Photo: Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 25%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "14 towns became one city in 1965.",
+   "numeral": "01",
+   "list": [
+    "Auteuil",
+    "Chomedey",
+    "Duvernay",
+    "Fabreville",
+    "Îles-Laval",
+    "Laval-des-Rapides",
+    "Laval-Ouest",
+    "Laval-sur-le-Lac",
+    "Pont-Viau",
+    "Saint-François",
+    "Saint-Vincent-de-Paul",
+    "Sainte-Dorothée",
+    "Sainte-Rose",
+    "Vimont"
+   ],
+   "body": "On August 6, 1965, these 14 municipalities merged into one city. Their names live on as sectors.",
+   "source": "Per Ville de Laval + The Canadian Encyclopedia"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Why the city is called Laval.",
+   "numeral": "02",
+   "timeline": [
+    "1636: Jesuits",
+    "1675: Mgr de Laval",
+    "1680: Séminaire"
+   ],
+   "body": "The island is Île Jésus. The city is named after François de Laval, the island's seigneur from 1675.",
+   "source": "Per Ville de Laval + The Canadian Encyclopedia"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Three parishes came first.",
+   "numeral": "03",
+   "photo": {
+    "file": "photos/c-47668280-b4bfe85829.jpg",
+    "credit": "Old postcard, Saint-Vincent-de-Paul · Photo: Unknown, Public domain, via Wikimedia Commons",
+    "position": "center 55%"
+   },
+   "body": "Vieux-Sainte-Rose and Vieux-Saint-Vincent-de-Paul still have heritage village cores and 1850s churches.",
+   "source": "Per Ville de Laval + The Canadian Encyclopedia",
+   "timeline": [
+    "1721: Saint-François",
+    "1740: Sainte-Rose",
+    "1743: St-Vincent"
+   ]
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "FACT 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Chomedey was three towns first.",
+   "numeral": "04",
+   "photo": {
+    "file": "photos/c-126122272-bb9842f03c.jpg",
+    "credit": "Église Saint-Martin, Chomedey · Photo: ndoduc, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 60%"
+   },
+   "timeline": [
+    "3 towns",
+    "1961: Chomedey",
+    "1965: Laval"
+   ],
+   "body": "L'Abord-à-Plouffe, Renaud and Saint-Martin merged in 1961. Saint-Martin's parish dates back to 1774.",
+   "source": "Per Ville de Laval archives"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Listings still use sector names.",
+   "numeral": "05",
+   "banner": {
+    "icon": "search",
+    "text": "On Centris: Laval (Sainte-Rose)"
+   },
+   "body": "Search by sector, compare homes within it, then visit two or three sectors in person before you choose.",
+   "source": "Per Centris.ca, Dec 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "New to Laval? Let's find your sector.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Think of me as the friend who happens to know Laval real estate.",
+   "save": "Save this for your move"
+  }
+ ]
+}

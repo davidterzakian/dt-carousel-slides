@@ -83,3 +83,6 @@ Duvernay residential street Laval
 Laval plex duplex triplex Québec
 Laval-des-Rapides rue Laval
 Pont-Viau boulevard des Prairies Laval
+Laval Sainte-Rose village core boulevard Sainte-Rose
+Vieux-Saint-Martin Laval heritage
+Saint-François Laval village riverside

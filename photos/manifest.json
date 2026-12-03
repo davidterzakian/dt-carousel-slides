@@ -977,7 +977,9 @@
    "attribution_required": true,
    "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "c-22406058",
@@ -1046,7 +1048,9 @@
    "attribution_required": false,
    "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "c-21599003",
@@ -3003,7 +3007,7 @@
    "credit": "Photo: Philippe Du Berger from Montréal, CC BY 2.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -4901,7 +4905,7 @@
    "credit": "Photo: Patrice78500, CC BY-SA 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -6103,7 +6107,9 @@
    "attribution_required": true,
    "reviewed": false,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-03"
+   ]
   },
   {
    "id": "c-126122281",
@@ -10991,7 +10997,7 @@
    "credit": "Photo: Celette, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
