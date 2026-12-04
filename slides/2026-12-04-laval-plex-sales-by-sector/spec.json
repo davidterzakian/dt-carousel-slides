@@ -1,0 +1,167 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL INVESTOR GUIDE",
+   "badge": "5 numbers",
+   "icons": [
+    "building",
+    "pin",
+    "chart",
+    "dollar",
+    "clock"
+   ],
+   "title": "Where do Laval plexes actually sell?",
+   "sub": "Plex sales sector by sector, from Chomedey to Sainte-Rose.",
+   "photo": {
+    "file": "photos/c-168310454-6f6cd65d9a.jpg",
+    "credit": "Avenue Quintal, Laval-des-Rapides · Photo: Natthager, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 55%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "314 plex sales in one year",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "building",
+     "title": "314 sales",
+     "sub": "Last 4 quarters"
+    },
+    {
+     "icon": "bag",
+     "title": "$872,625",
+     "sub": "Median price"
+    },
+    {
+     "icon": "clock",
+     "title": "50 days",
+     "sub": "Average on market"
+    }
+   ],
+   "body": "A plex here means 2 to 5 units. Next: which Laval sectors those sales actually came from.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "4 sectors, 70% of plex sales",
+   "numeral": "02",
+   "bars": {
+    "icon": "chart",
+    "label": "PLEX SALES · LAST 4 QUARTERS",
+    "rows": [
+     {
+      "label": "Chomedey",
+      "value": "100",
+      "pct": 1.0
+     },
+     {
+      "label": "Laval-des-Rapides",
+      "value": "53",
+      "pct": 0.53
+     },
+     {
+      "label": "Pont-Viau",
+      "value": "36",
+      "pct": 0.36
+     },
+     {
+      "label": "Sainte-Rose",
+      "value": "32",
+      "pct": 0.32
+     }
+    ]
+   },
+   "body": "That's **221 of 314** sales. More sales means more recent comparables to price an offer against.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "NUMBER 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "A $119K gap in median price",
+   "numeral": "03",
+   "photo": {
+    "file": "photos/c-168310761-32fae68b6c.jpg",
+    "credit": "Pont-Viau from the Viau Bridge · Photo: Natthager, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 45%"
+   },
+   "body": "Chomedey's plex median: **$922,000**. Pont-Viau's: **$802,875**. Sainte-Rose and Laval-des-Rapides fall in between.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Smaller sectors: few sales, no median",
+   "numeral": "04",
+   "body": "Fabreville 15, Duvernay 9. Too few for a Centris median, so each sale weighs more.",
+   "source": "Per Centris, plex sales, last 4 quarters to Q3 2026",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "16 sales",
+     "sub": "Saint-Vincent-de-Paul"
+    },
+    {
+     "icon": "pin",
+     "title": "16 sales",
+     "sub": "Auteuil"
+    },
+    {
+     "icon": "pin",
+     "title": "13 sales",
+     "sub": "Vimont"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Days on market vary by sector",
+   "numeral": "05",
+   "photo": {
+    "file": "photos/c-58173724-c0b2c93f34.jpg",
+    "credit": "Église Sainte-Rose-de-Lima, Sainte-Rose · Photo: Pierre5018, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 50%"
+   },
+   "body": "Averages: Sainte-Rose **43 days**, Chomedey 45, Pont-Viau 46. Laval-des-Rapides took the longest: 56.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Eyeing a Laval plex? Send it to me.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your plex search"
+  }
+ ]
+}
