@@ -11520,9 +11520,30 @@
    "reviewed": false,
    "use": true,
    "used_on": []
+  },
+  {
+   "id": "c-136582714",
+   "file": "photos/c-136582714-7fbf58223b.jpg",
+   "title": "Parc Paul-Marcel-Maheu, terrain de baseball 12",
+   "description": "baseball field in Laval, Quebec",
+   "sectors": [],
+   "landmarks": [],
+   "orientation": "landscape",
+   "width": 1600,
+   "height": 450,
+   "author": "Miguel Tremblay",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "Wikimedia Commons",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Parc_Paul-Marcel-Maheu,_terrain_de_baseball_12.jpg",
+   "credit": "Photo: Miguel Tremblay, CC0, via Wikimedia Commons",
+   "attribution_required": false,
+   "reviewed": false,
+   "use": true,
+   "used_on": []
   }
  ],
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "blocked": [
   "https://commons.wikimedia.org/wiki/File:60030-Auteuil-Hydro.jpeg",
   "https://commons.wikimedia.org/wiki/File:Auteuil_(Oise)_01.JPG",
