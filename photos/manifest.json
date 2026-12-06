@@ -1653,7 +1653,9 @@
    "attribution_required": true,
    "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "c-62456769",
@@ -1915,7 +1917,9 @@
    "attribution_required": true,
    "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "c-24768128",
@@ -6796,9 +6800,11 @@
    "source_page": "https://commons.wikimedia.org/wiki/File:REM_%C3%8Ele-Bigras_2025-12-18_station.jpg",
    "credit": "Photo: One of Many Tims, CC BY 4.0, via Wikimedia Commons",
    "attribution_required": true,
-   "reviewed": false,
+   "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-06"
+   ]
   },
   {
    "id": "c-23005703",

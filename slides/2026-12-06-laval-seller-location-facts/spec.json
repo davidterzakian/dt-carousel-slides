@@ -1,0 +1,144 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL SELLER GUIDE",
+   "badge": "5 facts",
+   "icons": [
+    "train",
+    "car",
+    "tree",
+    "drop",
+    "chart"
+   ],
+   "title": "Selling in Laval? List these 5 location facts",
+   "sub": "From your metro stop to the flood map, answer buyers first.",
+   "photo": {
+    "file": "photos/c-180341431-069804eed5.jpg",
+    "credit": "REM Île-Bigras station, Îles-Laval · Photo: One of Many Tims, CC BY 4.0, via Wikimedia Commons",
+    "position": "center 55%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Name your nearest station",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "train",
+     "title": "3 metro",
+     "sub": "Cartier to Montmorency"
+    },
+    {
+     "icon": "train",
+     "title": "2 REM",
+     "sub": "Île-Bigras, Sainte-Dorothée"
+    },
+    {
+     "icon": "train",
+     "title": "3 exo",
+     "sub": "Sainte-Rose, Vimont"
+    }
+   ],
+   "body": "**De La Concorde** serves both metro and exo trains. Tell buyers which station is closest.",
+   "source": "Per STL, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Know your bridge to Montreal",
+   "numeral": "02",
+   "photo": {
+    "file": "photos/c-145477966-1c7e79195c.jpg",
+    "credit": "Papineau-Leblanc Bridge, Rivière des Prairies · Photo: Guilhem Vellut, CC BY 2.0, via Wikimedia Commons",
+    "position": "center 50%"
+   },
+   "body": "Driving buyers will ask. Pont Viau, **Papineau-Leblanc**, Médéric-Martin or Louis-Bisson: which bridge is closest?"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Point to the parks nearby",
+   "numeral": "03",
+   "photo": {
+    "file": "photos/c-55028973-e57a163bed.jpg",
+    "credit": "Centre de la nature, Duvernay · Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
+    "position": "center 50%"
+   },
+   "body": "Near the **Centre de la nature** in Duvernay? It's open year-round, with skating and ski trails in winter.",
+   "source": "Per Bonjour Québec, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "FACT 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Check the flood map first",
+   "numeral": "04",
+   "banner": {
+    "icon": "drop",
+    "text": "Search by address or lot number"
+   },
+   "body": "Near Rivière des Mille Îles or Rivière des Prairies? Look up your address before a buyer does.",
+   "source": "Per Québec.ca flood-zone map, November 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Buyers have more to compare",
+   "numeral": "05",
+   "cards": [
+    {
+     "icon": "home",
+     "title": "792 listings",
+     "sub": "Active, up 17% in a year"
+    },
+    {
+     "icon": "bag",
+     "title": "$630,000",
+     "sub": "Median price"
+    },
+    {
+     "icon": "clock",
+     "title": "36 days",
+     "sub": "Average on market"
+    }
+   ],
+   "body": "More houses for sale means more side-by-side comparing. Clear location facts help yours stand out.",
+   "source": "Per Centris, Laval single-family, Q3 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Selling in Laval? Let's map out your listing.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your listing prep"
+  }
+ ]
+}
