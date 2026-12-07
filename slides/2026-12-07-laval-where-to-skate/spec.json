@@ -1,0 +1,166 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "NEW TO LAVAL",
+   "badge": "5 tips",
+   "icons": [
+    "pin",
+    "clock",
+    "search",
+    "shield",
+    "star"
+   ],
+   "title": "First Laval winter? Here's where to skate",
+   "sub": "From Chomedey to Sainte-Rose: where to go and what to check first.",
+   "photo": {
+    "file": "photos/c-31109995-902cf5f899.jpg",
+    "credit": "Île Paton in winter, Chomedey · Photo: Laurent Bélanger, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 60%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "TIP 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Try the new covered rink",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "Parc Pie-X",
+     "sub": "Chomedey, rue du Val-Martin"
+    },
+    {
+     "icon": "shield",
+     "title": "Covered + cold",
+     "sub": "Refrigerated outdoor ice"
+    }
+   ],
+   "body": "Laval's first covered, refrigerated outdoor rink. **Free skating**, and you can borrow skates and helmets on site.",
+   "source": "Per NoovoMoi, November 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "TIP 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Ice that doesn't wait for cold",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "Parc Émile",
+     "sub": "Laval-des-Rapides"
+    },
+    {
+     "icon": "bookmark",
+     "title": "Pick-up hockey",
+     "sub": "Reserve a spot first"
+    }
+   ],
+   "body": "Bleu Blanc Bouge has refrigerated ice. In January 2024, it was Laval's **only** open outdoor rink.",
+   "source": "Per Courrier Laval, January 2024; Tourisme Laval"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "TIP 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Skate by the river",
+   "numeral": "03",
+   "chips": [
+    {
+     "icon": "check",
+     "label": "Free"
+    },
+    {
+     "icon": "clock",
+     "label": "10 a.m.–5 p.m."
+    },
+    {
+     "icon": "users",
+     "label": "First come"
+    }
+   ],
+   "body": "Parc de la Rivière-des-Mille-Îles, 345 boul. Sainte-Rose. No reservation needed, open daily.",
+   "source": "Per Parc de la Rivière-des-Mille-Îles, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "TIP 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Park rinks need a cold week",
+   "numeral": "04",
+   "chips": [
+    {
+     "icon": "trend-down",
+     "label": "-5°C or colder"
+    },
+    {
+     "icon": "clock",
+     "label": "7 days in a row"
+    },
+    {
+     "icon": "ruler",
+     "label": "75 mm of ice"
+    }
+   ],
+   "body": "Neighbourhood rinks open when the weather allows. Check rink status on **laval.ca** before you head out.",
+   "source": "Per Courrier Laval, December 2024 and January 2024"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "TIP 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Pack a helmet for the kids",
+   "numeral": "05",
+   "cards": [
+    {
+     "icon": "shield",
+     "title": "8 and under",
+     "sub": "Helmet required"
+    },
+    {
+     "icon": "shield",
+     "title": "Beginners",
+     "sub": "Helmet required"
+    },
+    {
+     "icon": "users",
+     "title": "12 and under",
+     "sub": "With an adult at Pie-X"
+    }
+   ],
+   "body": "City rules at Pie-X and Bleu Blanc Bouge. Free hockey also needs a full visor and neck guard.",
+   "source": "Per Ville de Laval rink rules; NoovoMoi, March 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Moving to Laval? Let's find your sector.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for winter"
+  }
+ ]
+}
