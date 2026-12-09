@@ -1,0 +1,138 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL BUYER GUIDE",
+   "badge": "5 checks",
+   "icons": [
+    "home",
+    "hammer",
+    "shield",
+    "search",
+    "file",
+    "clock"
+   ],
+   "title": "Buying a new build in Laval? 5 checks first",
+   "sub": "Cranes are up across Laval. Know the new-home warranty before you sign.",
+   "photo": {
+    "file": "photos/c-123281733-022e46249d.jpg",
+    "credit": "Construction on Av. Léo-Lacombe, Laval · Photo: Elli, CC0, via Wikimedia Commons",
+    "position": "center 45%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Is the building even covered?",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "home",
+     "title": "Houses + plexes",
+     "sub": "Plexes up to 5 units"
+    },
+    {
+     "icon": "building",
+     "title": "Condos",
+     "sub": "Max 4 stacked units"
+    }
+   ],
+   "body": "Laval started **4,613 homes** in 2025. Taller condo towers fall outside the mandatory plan, so ask first.",
+   "source": "Per Laval News, June 2026; RBQ; DuProprio, Feb. 2024"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Look up the builder first",
+   "numeral": "02",
+   "photo": {
+    "file": "photos/c-123281734-890748f2d1.jpg",
+    "credit": "Seen from De La Concorde station · Photo: Elli, CC0, via Wikimedia Commons",
+    "position": "center 55%"
+   },
+   "body": "Builders of covered homes must be accredited by **GCR**. Its free online directory shows their claims and inspection results.",
+   "source": "Per Régie du bâtiment du Québec (RBQ)"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "CHECK 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Your deposit has a $50K cap",
+   "numeral": "03",
+   "banner": {
+    "icon": "shield",
+    "text": "Partial payments protected up to $50,000"
+   },
+   "body": "Late delivery? The plan covers moving, storage and relocation costs, **up to $6,000** in total.",
+   "source": "Per Québec new-home guarantee plan guide (RBQ)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Bring a pro to the walkthrough",
+   "numeral": "04",
+   "chips": [
+    {
+     "icon": "search",
+     "label": "Inspector"
+    },
+    {
+     "icon": "ruler",
+     "label": "Technologist"
+    },
+    {
+     "icon": "file",
+     "label": "Checklist"
+    }
+   ],
+   "body": "You inspect with the builder before acceptance. List every visible defect. Not moved in? **3 days** to add more.",
+   "source": "Per Québec new-home guarantee plan guide (RBQ)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Know the 1-3-5 year clock",
+   "numeral": "05",
+   "timeline": [
+    "1 yr: workmanship",
+    "3 yrs: latent defects",
+    "5 yrs: major defects"
+   ],
+   "body": "Found a defect? Declare it **in writing** to the builder and GCR, generally within six months of finding it.",
+   "source": "Per garantie.gouv.qc.ca (Gouvernement du Québec)"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Touring a Laval new build? Send it to me.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your next visit"
+  }
+ ]
+}
