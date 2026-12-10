@@ -1,0 +1,156 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL SELLER GUIDE",
+   "badge": "5 rules",
+   "icons": [
+    "home",
+    "flame",
+    "zap",
+    "key",
+    "file",
+    "check"
+   ],
+   "title": "What stays when you sell in Laval?",
+   "sub": "Inclusions often spark disputes. Keep your list clear.",
+   "photo": {
+    "file": "photos/c-55202359-079308f16a.jpg",
+    "credit": "Homes along the Rivière des Prairies, Laval · Photo: Jiaqian AirplaneFan, CC BY 3.0, via Wikimedia Commons",
+    "position": "center 42%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Attached items go with the house",
+   "numeral": "01",
+   "photo": {
+    "file": "photos/c-127379721-7c28d5ee4f.jpg",
+    "credit": "Maison André-Benjamin-Papineau, Chomedey · Photo: Luc Noppen, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 55%"
+   },
+   "body": "Heating, electrical and lighting fixtures are included automatically. Keeping the chandelier? Exclude it **in writing**.",
+   "source": "Per OACIQ, April 2025"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Loose items are up for negotiation",
+   "numeral": "02",
+   "chips": [
+    {
+     "icon": "home",
+     "label": "Appliances"
+    },
+    {
+     "icon": "waves",
+     "label": "Hot tub"
+    },
+    {
+     "icon": "sun",
+     "label": "Blinds"
+    }
+   ],
+   "body": "Unattached items normally stay with you. Including the fridge or hot tub? Agree on it and **name it**.",
+   "source": "Per OACIQ, April 2025"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "RULE 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Rented equipment isn't yours to sell",
+   "numeral": "03",
+   "cards": [
+    {
+     "icon": "flame",
+     "title": "Water heater",
+     "sub": "Leased or financed?"
+    },
+    {
+     "icon": "shield",
+     "title": "Alarm system",
+     "sub": "Check the contract"
+    },
+    {
+     "icon": "zap",
+     "title": "Heat pump",
+     "sub": "Ask if it transfers"
+    }
+   ],
+   "body": "Not paid off? Exclude it, or check if the buyer can **take over the contract**. Gather invoices early.",
+   "source": "Per OACIQ, April 2025"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Describe each item precisely",
+   "numeral": "04",
+   "chips": [
+    {
+     "icon": "search",
+     "label": "Brand"
+    },
+    {
+     "icon": "file",
+     "label": "Model"
+    },
+    {
+     "icon": "star",
+     "label": "Colour"
+    },
+    {
+     "icon": "pin",
+     "label": "Location"
+    }
+   ],
+   "body": "Use the same list on your brokerage contract, listing sheet and promise to purchase. Vague lists lead to disputes.",
+   "source": "Per OACIQ"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "RULE 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Included means working on delivery day",
+   "numeral": "05",
+   "banner": {
+    "icon": "check",
+    "text": "No legal warranty of quality, but it must work"
+   },
+   "body": "From a Fabreville bungalow to an Auteuil cottage, included items must work when you **hand over the keys**.",
+   "source": "Per OACIQ, standard forms"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Selling in Laval? Let's build your list together.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "I'll give it to you straight, no arrogance, no fluff.",
+   "save": "Save this for when you list"
+  }
+ ]
+}
