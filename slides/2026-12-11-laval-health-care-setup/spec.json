@@ -1,0 +1,152 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL RELOCATION GUIDE",
+   "badge": "5 steps",
+   "icons": [
+    "shield",
+    "message",
+    "search",
+    "file",
+    "pin",
+    "check"
+   ],
+   "title": "New to Laval? Set up health care first.",
+   "sub": "Five steps to take before you need a doctor.",
+   "photo": {
+    "file": "photos/c-38718243-0a4de68e25.jpg",
+    "credit": "Hôpital de la Cité-de-la-Santé, Laval · Photo: Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 0%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Register with the RAMQ",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "From abroad",
+     "sub": "Wait of up to 3 months"
+    },
+    {
+     "icon": "arrows",
+     "title": "From a province",
+     "sub": "Home plan covers the wait"
+    }
+   ],
+   "body": "Health coverage isn't automatic for most newcomers. Register once settled; coverage usually starts **within 3 months**.",
+   "source": "Per RAMQ, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "STEP 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Save 811 in your phone",
+   "numeral": "02",
+   "chips": [
+    {
+     "icon": "message",
+     "label": "Nurse line"
+    },
+    {
+     "icon": "users",
+     "label": "Info-Social"
+    },
+    {
+     "icon": "clock",
+     "label": "24/7"
+    },
+    {
+     "icon": "check",
+     "label": "Free"
+    }
+   ],
+   "body": "Option 1 connects you to a nurse, any hour, every day. Free and confidential. Option 2 is **Info-Social**.",
+   "source": "Per Québec.ca, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "No family doctor yet? Use the GAP",
+   "numeral": "03",
+   "cards": [
+    {
+     "icon": "message",
+     "title": "811, option 3",
+     "sub": "Help by phone"
+    },
+    {
+     "icon": "search",
+     "title": "Online form",
+     "sub": "Request a callback"
+    }
+   ],
+   "body": "The GAP can help book an appointment or refer you to a pharmacist. Phone line: **8–8 weekdays, 8–4 weekends**.",
+   "source": "Per Québec.ca, April 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Join the family doctor waiting list",
+   "numeral": "04",
+   "banner": {
+    "icon": "file",
+    "text": "Québec Family Doctor Finder (GAMF)"
+   },
+   "body": "Sign up online. You'll need a **valid health card**, and RAMQ must have your current address. Wait times vary.",
+   "source": "Per Santé Québec, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Know your Laval CLSCs and ER",
+   "numeral": "05",
+   "list": [
+    "Sainte-Rose",
+    "Marigot",
+    "Mille-Îles",
+    "Ouest-de-l'Île",
+    "Ruisseau-Papineau",
+    "Idola-Saint-Jean"
+   ],
+   "body": "Hospital ER: **Cité-de-la-Santé**, 1755 boulevard René-Laennec. Real emergency? Call 911.",
+   "source": "Per Santé Québec Laval, January 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Moving to Laval? Let's find your sector.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your move"
+  }
+ ]
+}
