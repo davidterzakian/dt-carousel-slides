@@ -1,0 +1,202 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL INVESTOR GUIDE",
+   "badge": "5 numbers",
+   "icons": [
+    "chart",
+    "building",
+    "pin",
+    "percent",
+    "search"
+   ],
+   "title": "Laval rentals: 0.2% to 4.5% vacant by sector",
+   "sub": "Fresh CMHC numbers, October 2026, read for plex buyers.",
+   "photo": {
+    "file": "photos/c-5976667-0cbc911683.jpg",
+    "credit": "Aerial view of Laval · Photo: Laslovarga, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 40%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Laval overall: 3.2% vacant",
+   "numeral": "01",
+   "bars": {
+    "icon": "chart",
+    "label": "RENTAL VACANCY RATE",
+    "rows": [
+     {
+      "label": "Laval · Oct 2026",
+      "value": "3.2%",
+      "pct": 0.55
+     },
+     {
+      "label": "Laval · Oct 2025",
+      "value": "3.4%",
+      "pct": 0.59
+     },
+     {
+      "label": "City of Montréal · Oct 2026",
+      "value": "5.4%",
+      "pct": 0.93
+     }
+    ]
+   },
+   "body": "Purpose-built rentals with 3+ units. Laval stayed tighter than the City of Montréal this fall.",
+   "source": "Per CMHC Rental Market Survey, October 2025 and 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "NUMBER 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "The tightest sectors",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "Sainte-Dorothée",
+     "sub": "0.2% vacant"
+    },
+    {
+     "icon": "pin",
+     "title": "Vimont",
+     "sub": "1.1% vacant"
+    },
+    {
+     "icon": "pin",
+     "title": "Pont-Viau",
+     "sub": "2.3% vacant"
+    }
+   ],
+   "photo": {
+    "file": "photos/c-126122263-86eed61bcf.jpg",
+    "credit": "Église Sainte-Dorothée · Photo: ndoduc, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 55%"
+   },
+   "body": "Very few empty units this fall, which usually means shorter gaps between tenants.",
+   "source": "Per CMHC, October 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Where tenants have more choice",
+   "numeral": "03",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "Sainte-Rose",
+     "sub": "4.5% vacant"
+    },
+    {
+     "icon": "pin",
+     "title": "Chomedey",
+     "sub": "4.3% vacant"
+    },
+    {
+     "icon": "pin",
+     "title": "Laval-des-Rapides",
+     "sub": "4.0% vacant"
+    }
+   ],
+   "photo": {
+    "file": "photos/c-58173728-8a511ffb92.jpg",
+    "credit": "Église Sainte-Rose-de-Lima · Photo: Pierre5018, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 45%"
+   },
+   "body": "All above Laval's 3.2%. Compare a building's rents with similar units listed nearby before you offer.",
+   "source": "Per CMHC, Oct 2026 (Sainte-Rose: low reliability)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Cheaper units fill faster",
+   "numeral": "04",
+   "bars": {
+    "icon": "trend-up",
+    "label": "LAVAL VACANCY BY MONTHLY RENT",
+    "rows": [
+     {
+      "label": "Under $750",
+      "value": "0.5%",
+      "pct": 0.09
+     },
+     {
+      "label": "$1,000 to $1,249",
+      "value": "1.8%",
+      "pct": 0.31
+     },
+     {
+      "label": "$1,250 to $1,499",
+      "value": "4.5%",
+      "pct": 0.78
+     },
+     {
+      "label": "$1,500 and up",
+      "value": "5.8%",
+      "pct": 1.0
+     }
+    ]
+   },
+   "body": "Lower-rent units barely sit empty. At **$1,500 and up**, vacancy climbs. Know where your rents land.",
+   "source": "Per CMHC, October 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "NUMBER 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "No CMHC number? Ask the seller",
+   "numeral": "05",
+   "chips": [
+    {
+     "icon": "file",
+     "label": "Rent roll"
+    },
+    {
+     "icon": "home",
+     "label": "Signed leases"
+    },
+    {
+     "icon": "clock",
+     "label": "Empty months"
+    }
+   ],
+   "body": "CMHC published no overall rate for Auteuil, Fabreville, Laval-Ouest, Saint-François or Saint-Vincent-de-Paul. Ask for each unit's history.",
+   "source": "Per CMHC, October 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Weighing a Laval plex? Send it to me.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your plex hunt"
+  }
+ ]
+}
