@@ -1,0 +1,152 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL BUYER GUIDE",
+   "badge": "5 checks",
+   "icons": [
+    "flame",
+    "home",
+    "search",
+    "shield",
+    "file"
+   ],
+   "title": "Wood stove or oil furnace? 5 Laval checks",
+   "sub": "Heating rules to know before you offer, from Duvernay to Laval-Ouest.",
+   "photo": {
+    "file": "photos/c-54594127-d5114805c2.jpg",
+    "credit": "Centre de la nature in winter, Duvernay · Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
+    "position": "center 55%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "One wood-burning rule, all 14 sectors",
+   "numeral": "01",
+   "list": [
+    "Auteuil",
+    "Chomedey",
+    "Duvernay",
+    "Fabreville",
+    "Îles-Laval",
+    "Laval-des-Rapides",
+    "Laval-Ouest",
+    "Laval-sur-le-Lac",
+    "Pont-Viau",
+    "Saint-François",
+    "Saint-Vincent-de-Paul",
+    "Sainte-Dorothée",
+    "Sainte-Rose",
+    "Vimont"
+   ],
+   "body": "Since **Oct 1, 2026**, Laval bans burning in uncertified stoves or fireplaces, or ones over **7.5 g/h** of particles.",
+   "source": "Per Ville de Laval, bylaw L-12792 (checked Dec 2026)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Find the certification plate",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "flame",
+     "title": "Wood stove",
+     "sub": "Look at the back"
+    },
+    {
+     "icon": "home",
+     "title": "Fireplace",
+     "sub": "Behind the grille"
+    },
+    {
+     "icon": "search",
+     "title": "Insert",
+     "sub": "Side or behind the front"
+    }
+   ],
+   "body": "Laval's guide treats a unit with no plate, usually pre-1990, as **not certified**. Ask the seller for the model.",
+   "source": "Per Ville de Laval fireplace ID guide, January 2025"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "CHECK 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Ask if it was declared to the city",
+   "numeral": "03",
+   "banner": {
+    "icon": "check",
+    "text": "Replaced or removed? Declare within 160 days"
+   },
+   "body": "Laval owners had to declare wood stoves and fireplaces. Ask the seller if it's done, and for the paperwork.",
+   "source": "Per Ville de Laval, bylaw L-12792 (checked Dec 2026)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Oil furnace? No swapping to gas",
+   "numeral": "04",
+   "chips": [
+    {
+     "icon": "zap",
+     "label": "Heat pump"
+    },
+    {
+     "icon": "home",
+     "label": "Electric furnace"
+    },
+    {
+     "icon": "drop",
+     "label": "Electric boiler"
+    }
+   ],
+   "body": "In bungalows, duplexes and triplexes, Québec bans replacing an oil furnace with **oil or gas**. Ask its age.",
+   "source": "Per Québec.ca, June 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "CHECK 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Old oil tank? Ask who removes it",
+   "numeral": "05",
+   "banner": {
+    "icon": "alert",
+    "text": "Removal must follow current standards"
+   },
+   "body": "The contractor must declare the work online. Ask the seller for proof, and your inspector what to check.",
+   "source": "Per Québec.ca, June 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Touring a Laval home this winter? Send it to me.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your next showing"
+  }
+ ]
+}

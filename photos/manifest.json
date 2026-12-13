@@ -3535,7 +3535,8 @@
    "reviewed": true,
    "use": true,
    "used_on": [
-    "2026-11-04"
+    "2026-11-04",
+    "2026-12-13"
    ]
   },
   {
@@ -5379,7 +5380,7 @@
    "credit": "Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
