@@ -1,0 +1,182 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL SELLER GUIDE",
+   "badge": "5 steps",
+   "icons": [
+    "home",
+    "key",
+    "clock",
+    "handshake",
+    "file"
+   ],
+   "title": "Moving up or down in Laval? Sell first or buy first?",
+   "sub": "How the timing works when one sale pays for the next home.",
+   "photo": {
+    "file": "photos/c-203930415-7bff02c932.jpg",
+    "credit": "Laval near Pont Louis-Bisson · Photo: Maxime Laterreur, CC BY 4.0, via Wikimedia Commons",
+    "position": "center 45%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Know how fast your sector sells",
+   "numeral": "01",
+   "bars": {
+    "icon": "clock",
+    "label": "AVG DAYS ON MARKET · HOUSES",
+    "rows": [
+     {
+      "label": "Vimont",
+      "value": "30 days",
+      "pct": 0.75
+     },
+     {
+      "label": "Laval-des-Rapides",
+      "value": "34 days",
+      "pct": 0.85
+     },
+     {
+      "label": "Auteuil",
+      "value": "35 days",
+      "pct": 0.875
+     },
+     {
+      "label": "Saint-Vincent-de-Paul",
+      "value": "35 days",
+      "pct": 0.875
+     },
+     {
+      "label": "All of Laval",
+      "value": "35 days",
+      "pct": 0.875
+     }
+    ]
+   },
+   "body": "About a month in these sectors. Then add the weeks between an accepted offer and the notary.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "STEP 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Option A: sell first",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "check",
+     "title": "Budget is clear",
+     "sub": "You know your sale price"
+    },
+    {
+     "icon": "alert",
+     "title": "The catch",
+     "sub": "You may need a stopgap"
+    }
+   ],
+   "photo": {
+    "file": "photos/c-203168309-2d4ea935af.jpg",
+    "credit": "Gare Vimont · Photo: One of Many Tims, CC BY 4.0, via Wikimedia Commons",
+    "position": "center 60%"
+   },
+   "body": "Selling in Vimont? A later occupancy date in your sale can buy time to find the next home."
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Option B: buy, conditional on selling",
+   "numeral": "03",
+   "banner": {
+    "icon": "clock",
+    "text": "72 hours to commit or withdraw"
+   },
+   "body": "Found a house in Auteuil first? Your offer can depend on your sale. A firmer offer elsewhere starts the clock.",
+   "source": "Per OACIQ, March 2013, and Centris, April 2026",
+   "cards": [
+    {
+     "icon": "home",
+     "title": "The condition",
+     "sub": "Your home has to sell first"
+    },
+    {
+     "icon": "search",
+     "title": "Seller keeps going",
+     "sub": "Can still accept offers"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Option C: a bridge loan",
+   "numeral": "04",
+   "cards": [
+    {
+     "icon": "file",
+     "title": "Firm sale first",
+     "sub": "Lenders usually ask for it"
+    },
+    {
+     "icon": "clock",
+     "title": "Short term",
+     "sub": "Often up to 90 days"
+    },
+    {
+     "icon": "percent",
+     "title": "Higher rate",
+     "sub": "Plus set-up and legal fees"
+    }
+   ],
+   "body": "Bought in Saint-Vincent-de-Paul before your sale closed? A bridge loan can cover the gap. Ask your mortgage broker.",
+   "source": "Per Centris, May 2025, and nesto, November 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Line up both deed dates",
+   "numeral": "05",
+   "timeline": [
+    "Sale firm",
+    "Sale deed",
+    "Purchase deed",
+    "Move-in"
+   ],
+   "body": "Selling in Laval-des-Rapides, buying in Vimont? Plan both deed dates together, and ask your notary about timing."
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Selling to buy in Laval? Let's map it out.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your next move"
+  }
+ ]
+}
