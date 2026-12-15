@@ -1,0 +1,154 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL RELOCATION GUIDE",
+   "badge": "3 stations",
+   "icons": [
+    "train",
+    "pin",
+    "clock",
+    "home",
+    "search"
+   ],
+   "title": "Laval has 3 metro stations. What's near each?",
+   "sub": "Cartier, De La Concorde and Montmorency, before you pick a sector.",
+   "photo": {
+    "file": "photos/c-31082396-bc0788cf12.jpg",
+    "credit": "De La Concorde station · Photo: Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 45%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STOP 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "The basics: Orange line, Zone B",
+   "numeral": "01",
+   "chips": [
+    {
+     "icon": "star",
+     "label": "Line 2 Orange"
+    },
+    {
+     "icon": "pin",
+     "label": "3 Laval stations"
+    },
+    {
+     "icon": "clock",
+     "label": "Open since 2007"
+    },
+    {
+     "icon": "check",
+     "label": "All Modes AB fare"
+    }
+   ],
+   "body": "All three stations are on the Orange line. Bus-only fares don't work here: you need **All Modes AB**.",
+   "source": "Per STL and STM, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STOP 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Cartier: Pont-Viau",
+   "numeral": "02",
+   "photo": {
+    "file": "photos/c-31480175-093ced8e19.jpg",
+    "credit": "Cartier station · Photo: Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 55%"
+   },
+   "body": "First stop after the river. **Terminus Cartier** buses sit above it, near Parc Cartier and Parc du Marigot.",
+   "source": "Per STM and Wikipedia, 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "STOP 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "De La Concorde: metro meets train",
+   "numeral": "03",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "Metro",
+     "sub": "Orange line, Zone B"
+    },
+    {
+     "icon": "zap",
+     "title": "exo2 train",
+     "sub": "Saint-Jérôme line"
+    }
+   ],
+   "body": "Laval-des-Rapides' two-in-one station. Switch between the metro and the commuter train in one spot.",
+   "source": "Per STL, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STOP 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Montmorency: end of the line",
+   "numeral": "04",
+   "photo": {
+    "file": "photos/c-165068819-69ecbe95a9.jpg",
+    "credit": "Montmorency station · Photo: D. Benjamin Miller, CC0, via Wikimedia Commons",
+    "position": "center 60%"
+   },
+   "body": "In Laval-des-Rapides, near **Collège Montmorency**, UdeM's Laval campus, Place Bell and Centre Laval.",
+   "source": "Per STM, 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STOP 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Living near one? Check these 4 things",
+   "numeral": "05",
+   "chips": [
+    {
+     "icon": "clock",
+     "label": "Winter walk time"
+    },
+    {
+     "icon": "car",
+     "label": "Station parking"
+    },
+    {
+     "icon": "pin",
+     "label": "Bus to your street"
+    },
+    {
+     "icon": "search",
+     "label": "Ride at rush hour"
+    }
+   ],
+   "body": "Visit at your real commute time. Walk it, find the bus that serves your street, then decide."
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "New to Laval? Let's find your stop.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your move"
+  }
+ ]
+}
