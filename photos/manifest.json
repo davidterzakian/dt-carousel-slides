@@ -168,7 +168,8 @@
    "reviewed": true,
    "use": true,
    "used_on": [
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-17"
    ]
   },
   {
@@ -2088,10 +2089,11 @@
    "source_page": "https://commons.wikimedia.org/wiki/File:Station_d%27eau_potable_Chomedey_(2).jpg",
    "credit": "Photo: Laurent Bélanger, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
-   "reviewed": false,
+   "reviewed": true,
    "use": true,
    "used_on": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-17"
    ]
   },
   {
