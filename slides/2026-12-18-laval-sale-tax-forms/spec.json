@@ -1,0 +1,157 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL SELLER GUIDE",
+   "badge": "5 points",
+   "icons": [
+    "home",
+    "bookmark",
+    "check",
+    "alert",
+    "shield"
+   ],
+   "title": "Sold your Laval home? The tax forms come next.",
+   "sub": "The principal residence exemption, in plain English.",
+   "photo": {
+    "file": "photos/c-145477947-237f7a75e1.jpg",
+    "credit": "Laval · Photo: Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
+    "position": "center 60%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "POINT 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Your home's gain is often tax-free",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "home",
+     "title": "You lived there",
+     "sub": "Even part of the year"
+    },
+    {
+     "icon": "users",
+     "title": "One per family",
+     "sub": "Per year, since 1982"
+    },
+    {
+     "icon": "ruler",
+     "title": "Lot size",
+     "sub": "Usually up to ½ hectare"
+    }
+   ],
+   "body": "If it was your **principal residence** every year you owned it, the gain is usually exempt.",
+   "source": "Per CRA, Income Tax Folio S1-F3-C2 (checked Dec 2026)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "POINT 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Why it matters at Laval prices",
+   "numeral": "02",
+   "photo": {
+    "file": "photos/c-27090966-5f216c9677.jpg",
+    "credit": "Parc de la Fabrique, Sainte-Rose · Photo: Jeangagnon, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 45%"
+   },
+   "body": "Median house price: **Sainte-Rose $650,968**, all of Laval $629,750. Big sale, big line on your return.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "POINT 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Exempt? You still report it",
+   "numeral": "03",
+   "cards": [
+    {
+     "icon": "bookmark",
+     "title": "Schedule 3",
+     "sub": "Federal return"
+    },
+    {
+     "icon": "check",
+     "title": "Form T2091",
+     "sub": "Principal residence"
+    },
+    {
+     "icon": "clock",
+     "title": "Report late?",
+     "sub": "$100/month, max $8,000"
+    }
+   ],
+   "body": "Since 2016, Ottawa wants the sale reported, even when no tax is owed.",
+   "source": "Per Canada Revenue Agency (canada.ca)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "POINT 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Québec has its own form",
+   "numeral": "04",
+   "cards": [
+    {
+     "icon": "bookmark",
+     "title": "TP-274-V",
+     "sub": "Québec form, with return"
+    },
+    {
+     "icon": "check",
+     "title": "Schedule G",
+     "sub": "Check box 109"
+    },
+    {
+     "icon": "clock",
+     "title": "Form missing?",
+     "sub": "$100/month, max $5,000"
+    }
+   ],
+   "body": "Two governments, two returns. File the Québec form for the **year of the sale**.",
+   "source": "Per Revenu Québec (revenuquebec.ca)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "POINT 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Rented part of it? Read this.",
+   "numeral": "05",
+   "banner": {
+    "icon": "building",
+    "text": "Chomedey plex median: $922,000"
+   },
+   "body": "Rented a unit? The gain may be split between your home and the rental part. Ask your accountant.",
+   "source": "Per Centris, last 4 quarters to Q3 2026 · CRA"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Selling in Laval? Let's plan it together.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "I'll give it to you straight, no arrogance, no fluff.",
+   "save": "Save this for tax season"
+  }
+ ]
+}

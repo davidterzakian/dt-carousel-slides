@@ -9030,7 +9030,8 @@
    "reviewed": false,
    "use": true,
    "used_on": [
-    "2026-11-19"
+    "2026-11-19",
+    "2026-12-18"
    ]
   },
   {
@@ -11619,7 +11620,9 @@
    "attribution_required": true,
    "reviewed": false,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-18"
+   ]
   },
   {
    "id": "c-69185608",
@@ -11689,7 +11692,7 @@
    "credit": "Photo: Thomas1313, CC BY-SA 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -11712,7 +11715,7 @@
    "credit": "Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -11735,7 +11738,7 @@
    "credit": "Photo: Thomas1313, CC BY-SA 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
