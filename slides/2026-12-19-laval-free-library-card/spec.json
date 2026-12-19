@@ -1,0 +1,175 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL RELOCATION GUIDE",
+   "badge": "5 perks",
+   "icons": [
+    "bookmark",
+    "key",
+    "star",
+    "clock",
+    "pin"
+   ],
+   "title": "New to Laval? Your free library card does a lot.",
+   "sub": "Nine libraries, from Fabreville to Chomedey. Here's what the card covers.",
+   "photo": {
+    "file": "photos/c-31110001-a07568c583.jpg",
+    "credit": "Île Paton, Chomedey · Photo: Laurent Bélanger, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 55%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "PERK 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Residents get the card free",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "key",
+     "title": "Avantages Laval",
+     "sub": "Free for Laval residents"
+    },
+    {
+     "icon": "check",
+     "title": "Bring 2 things",
+     "sub": "ID + proof of residence"
+    },
+    {
+     "icon": "pin",
+     "title": "Any branch",
+     "sub": "Sign up at any of the 9"
+    }
+   ],
+   "body": "Just moved in? Bring your ID and a proof of address to the closest branch. **No fee** for residents.",
+   "source": "Per Bibliothèques de Laval, Dec 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "PERK 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Borrow up to 30 items at once",
+   "numeral": "02",
+   "chips": [
+    {
+     "icon": "bookmark",
+     "label": "30 items"
+    },
+    {
+     "icon": "clock",
+     "label": "4 weeks"
+    },
+    {
+     "icon": "star",
+     "label": "3 video games"
+    },
+    {
+     "icon": "users",
+     "label": "2 board games"
+    },
+    {
+     "icon": "zap",
+     "label": "10 e-books"
+    }
+   ],
+   "body": "Loans run four weeks. In December, loans stretch to **five weeks** automatically, handy over the holidays.",
+   "source": "Per Bibliothèques de Laval + bylaw L-12795, May 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "PERK 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "No late fees since 2021",
+   "numeral": "03",
+   "banner": {
+    "icon": "check",
+    "text": "Late fees ended Feb. 1, 2021"
+   },
+   "body": "No daily fines. Just know: over 21 days late, your borrowing privileges pause until it's back.",
+   "source": "Per Bibliothèques de Laval + bylaw L-12795, May 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "PERK 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Sports gear is on loan, too",
+   "numeral": "04",
+   "cards": [
+    {
+     "icon": "star",
+     "title": "Telescope",
+     "sub": "For clear winter nights"
+    },
+    {
+     "icon": "leaf",
+     "title": "Nature kit",
+     "sub": "Grandir en nature"
+    },
+    {
+     "icon": "zap",
+     "title": "Balance bike",
+     "sub": "For little riders"
+    }
+   ],
+   "body": "Free sports and recreation gear loans, including at **Gabrielle-Roy** in Fabreville and **Joséphine-Marchand** in Chomedey.",
+   "source": "Per Ville de Laval branch pages, Nov 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "PERK 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Chomedey's newest branch",
+   "numeral": "05",
+   "chips": [
+    {
+     "icon": "pin",
+     "label": "1200 boul. Chomedey"
+    },
+    {
+     "icon": "users",
+     "label": "2 study rooms"
+    },
+    {
+     "icon": "search",
+     "label": "18 computers"
+    },
+    {
+     "icon": "building",
+     "label": "3D printer"
+    }
+   ],
+   "body": "**Joséphine-Marchand** opened in spring 2025 after the Multiculturelle branch closed. A quiet spot to study or work.",
+   "source": "Per Ville de Laval + Courrier Laval, 2025–2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Moving to Laval? Let's find your sector.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your move"
+  }
+ ]
+}
