@@ -6614,7 +6614,7 @@
    "credit": "Photo: Laurent Bélanger, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -10933,7 +10933,8 @@
    "reviewed": false,
    "use": true,
    "used_on": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-20"
    ]
   },
   {
@@ -11942,7 +11943,7 @@
    "credit": "Photo: Gaétan Veillette, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -11963,7 +11964,7 @@
    "credit": "Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -11984,7 +11985,7 @@
    "credit": "Photo: Robert Cutts from Bristol, England, UK, CC BY-SA 2.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -12005,7 +12006,7 @@
    "credit": "Photo: Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons",
    "attribution_required": false,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -12026,7 +12027,7 @@
    "credit": "Photo: Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons",
    "attribution_required": false,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {

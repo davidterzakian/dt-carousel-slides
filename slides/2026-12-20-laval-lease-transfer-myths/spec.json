@@ -1,0 +1,149 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL INVESTOR GUIDE",
+   "badge": "5 myths",
+   "icons": [
+    "key",
+    "file",
+    "clock",
+    "shield",
+    "home"
+   ],
+   "title": "Tenant wants to transfer the lease? 5 myths.",
+   "sub": "Lease transfers and sublets, explained for Laval plex owners.",
+   "photo": {
+    "file": "photos/c-203583370-359aabc5d7.jpg",
+    "credit": "Île Paton, Chomedey · Photo: Maxime Laterreur, CC BY 4.0, via Wikimedia Commons",
+    "position": "center 60%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "MYTH 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Myth: I can just ignore the notice",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "clock",
+     "title": "15 days",
+     "sub": "To give your reasons in writing"
+    },
+    {
+     "icon": "check",
+     "title": "No reply",
+     "sub": "Counts as a yes"
+    }
+   ],
+   "body": "**Fact:** the clock starts when you receive the tenant's notice. Silence means you consented to the transfer.",
+   "source": "Per TAL, form TAL-828 (2024-05)"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "MYTH 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Myth: saying no keeps the tenant",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "shield",
+     "title": "Serious reason",
+     "sub": "The lease continues"
+    },
+    {
+     "icon": "key",
+     "title": "Any other reason",
+     "sub": "The lease ends"
+    }
+   ],
+   "body": "**Fact:** since Feb. 21, 2024, a refusal without a serious reason ends the lease on the transfer date.",
+   "source": "Per TAL and Éducaloi, June 2025"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "MYTH 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Myth: sublets work the same",
+   "numeral": "03",
+   "cards": [
+    {
+     "icon": "shield",
+     "title": "Serious reason",
+     "sub": "Needed to refuse a sublet"
+    },
+    {
+     "icon": "clock",
+     "title": "15 days",
+     "sub": "Same window to reply"
+    }
+   ],
+   "body": "**Fact:** in a sublet, your tenant stays fully responsible. Sublet over 12 months in total? You may refuse renewal.",
+   "source": "Per TAL, December 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "MYTH 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Myth: I can charge a transfer fee",
+   "numeral": "04",
+   "banner": {
+    "icon": "check",
+    "text": "Reasonable expenses only"
+   },
+   "body": "**Fact:** you may only ask for reasonable expenses that the transfer or sublet actually causes you.",
+   "source": "Per TAL, form TAL-828 (2024-05)"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "MYTH 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Myth: your refusal is the final word",
+   "numeral": "05",
+   "cards": [
+    {
+     "icon": "pin",
+     "title": "Laval office",
+     "sub": "1434 boul. Daniel-Johnson"
+    },
+    {
+     "icon": "clock",
+     "title": "Mon to Fri",
+     "sub": "By appointment only"
+    }
+   ],
+   "body": "**Fact:** a tenant can ask the TAL to rule on a refusal. The Laval office is in Chomedey.",
+   "source": "Per TAL and 211 Québec, July 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Own a Laval plex? Let's go over your leases.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for later"
+  }
+ ]
+}
