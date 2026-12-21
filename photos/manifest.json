@@ -68,7 +68,8 @@
    "used_on": [
     "2026-11-17",
     "2026-12-05",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-21"
    ]
   },
   {
@@ -325,7 +326,8 @@
    "use": true,
    "used_on": [
     "2026-10-28",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-12-21"
    ]
   },
   {
@@ -11672,7 +11674,9 @@
    "attribution_required": true,
    "reviewed": false,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-21"
+   ]
   },
   {
    "id": "c-30421544",
@@ -12090,7 +12094,7 @@
    "credit": "Photo: Groupe de recherche en art du Québec, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -12111,7 +12115,7 @@
    "credit": "Photo: Groupe de recherche en art du Québec, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -12132,7 +12136,7 @@
    "credit": "Photo: Groupe de recherche en art du Québec, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -12153,7 +12157,7 @@
    "credit": "Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   }
  ],
