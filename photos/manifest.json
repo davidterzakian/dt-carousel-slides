@@ -12183,9 +12183,30 @@
    "reviewed": false,
    "use": true,
    "used_on": []
+  },
+  {
+   "id": "c-104618654",
+   "file": "photos/c-104618654-8493a39cab.jpg",
+   "title": "Maison, 184, Grande Allée Ouest, Québec façade 11-d.na.civile-87-2614",
+   "description": "",
+   "sectors": [],
+   "landmarks": [],
+   "orientation": "landscape",
+   "width": 1500,
+   "height": 976,
+   "author": "Groupe de recherche en art du Québec",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Maison,_184,_Grande_All%C3%A9e_Ouest,_Qu%C3%A9bec_fa%C3%A7ade_11-d.na.civile-87-2614.jpg",
+   "credit": "Photo: Groupe de recherche en art du Québec, CC BY-SA 4.0, via Wikimedia Commons",
+   "attribution_required": true,
+   "reviewed": false,
+   "use": true,
+   "used_on": []
   }
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "blocked": [
   "https://commons.wikimedia.org/wiki/File:60030-Auteuil-Hydro.jpeg",
   "https://commons.wikimedia.org/wiki/File:Auteuil_(Oise)_01.JPG",
