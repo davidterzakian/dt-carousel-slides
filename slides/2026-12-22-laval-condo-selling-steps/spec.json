@@ -1,0 +1,146 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL SELLER GUIDE",
+   "badge": "5 steps",
+   "icons": [
+    "building",
+    "file",
+    "search",
+    "clock",
+    "home"
+   ],
+   "title": "Selling your Laval condo? 5 things to line up first.",
+   "sub": "A newer syndicate rule, plus what Laval condo sales show.",
+   "photo": {
+    "file": "photos/c-145477841-09388e748a.jpg",
+    "credit": "Rivière des Prairies at Parc Gagné, Laval · Photo: Guilhem Vellut, CC BY 2.0, via Wikimedia Commons",
+    "position": "center 55%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Ask your syndicate for its certificate",
+   "numeral": "01",
+   "banner": {
+    "icon": "clock",
+    "text": "The syndicate has 15 days"
+   },
+   "body": "Required since **Aug 14, 2025**. The syndicate has 15 days to deliver it, so ask the day you list.",
+   "source": "Per OACIQ, Aug 2025, and RGCQ, Oct 2025"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Read it before buyers do",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "shield",
+     "title": "Contingency fund",
+     "sub": "Total in the fund"
+    },
+    {
+     "icon": "clock",
+     "title": "3 years of fees",
+     "sub": "Plus surpluses or deficits"
+    },
+    {
+     "icon": "hammer",
+     "title": "Planned work",
+     "sub": "Repairs, losses, disputes"
+    }
+   ],
+   "body": "It sums up the building's finances, insurance and condition. Spot surprises now, before an offer.",
+   "source": "Per OACIQ, Aug 2025"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "STEP 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Use the condo seller's declarations",
+   "numeral": "03",
+   "chips": [
+    {
+     "icon": "key",
+     "label": "Rented?"
+    },
+    {
+     "icon": "shield",
+     "label": "Sprinklers"
+    },
+    {
+     "icon": "file",
+     "label": "Contingency fund"
+    },
+    {
+     "icon": "waves",
+     "label": "Common pool"
+    }
+   ],
+   "body": "With a broker, the divided co-ownership form is mandatory. You answer to the best of your knowledge.",
+   "source": "Per OACIQ, Feb 2022"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Plan for more time than a house",
+   "numeral": "04",
+   "photo": {
+    "file": "photos/c-203168310-544d60ab20.jpg",
+    "credit": "Vimont station · Photo: One of Many Tims, CC BY 4.0, via Wikimedia Commons",
+    "position": "center 55%"
+   },
+   "body": "In **Vimont**, condos averaged 47 days on market last year. Laval-wide: 57 days in Q3 2026, vs 36 for houses.",
+   "source": "Per Centris, Q3 2026 and last 4 quarters"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Price against your own sector",
+   "numeral": "05",
+   "photo": {
+    "file": "photos/c-58173724-c0b2c93f34.jpg",
+    "credit": "Église Sainte-Rose-de-Lima · Photo: Pierre5018, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 45%"
+   },
+   "body": "Laval-des-Rapides condo median: $374,375. Sainte-Rose: **$447,112**. Price against sales near you, not all of Laval.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Thinking of selling your Laval condo? Let's talk.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for when you list"
+  }
+ ]
+}
