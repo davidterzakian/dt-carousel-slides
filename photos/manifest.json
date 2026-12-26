@@ -4129,7 +4129,8 @@
    "use": true,
    "used_on": [
     "2026-11-19",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-26"
    ]
   },
   {
@@ -5831,7 +5832,7 @@
    "credit": "Photo: Jeangagnon, CC BY-SA 4.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
