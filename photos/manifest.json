@@ -12216,9 +12216,30 @@
    "reviewed": false,
    "use": true,
    "used_on": []
+  },
+  {
+   "id": "c-118420163",
+   "file": "photos/c-118420163-5dfa48a66c.jpg",
+   "title": "Roy - Vieux manoirs, vieilles maisons, 1927 page 031",
+   "description": "Image from f-s : Roy - Vieux manoirs, vieilles maisons, 1927.djvu",
+   "sectors": [],
+   "landmarks": [],
+   "orientation": "landscape",
+   "width": 1600,
+   "height": 1090,
+   "author": "Pierre-Georges Roy",
+   "license": "Public domain",
+   "license_url": "",
+   "source": "Wikimedia Commons",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Roy_-_Vieux_manoirs,_vieilles_maisons,_1927_page_031.jpg",
+   "credit": "Photo: Pierre-Georges Roy, Public domain, via Wikimedia Commons",
+   "attribution_required": false,
+   "reviewed": false,
+   "use": true,
+   "used_on": []
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "blocked": [
   "https://commons.wikimedia.org/wiki/File:60030-Auteuil-Hydro.jpeg",
   "https://commons.wikimedia.org/wiki/File:Auteuil_(Oise)_01.JPG",
