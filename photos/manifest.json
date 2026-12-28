@@ -12246,9 +12246,30 @@
    "reviewed": false,
    "use": true,
    "used_on": []
+  },
+  {
+   "id": "c-202169489",
+   "file": "photos/c-202169489-04730ce81b.jpg",
+   "title": "Sainte-Brigitte-de-Laval1",
+   "description": "Aerial view of Sainte-Brigitte-de-Laval",
+   "sectors": [],
+   "landmarks": [],
+   "orientation": "landscape",
+   "width": 1600,
+   "height": 982,
+   "author": "Roncanada",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "Wikimedia Commons",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sainte-Brigitte-de-Laval1.jpg",
+   "credit": "Photo: Roncanada, CC BY-SA 4.0, via Wikimedia Commons",
+   "attribution_required": true,
+   "reviewed": false,
+   "use": true,
+   "used_on": []
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "blocked": [
   "https://commons.wikimedia.org/wiki/File:60030-Auteuil-Hydro.jpeg",
   "https://commons.wikimedia.org/wiki/File:Auteuil_(Oise)_01.JPG",
