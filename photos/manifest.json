@@ -140,7 +140,7 @@
    "credit": "Photo: Jean-Philippe Boulet, CC BY 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": true,
-   "use": true,
+   "use": false,
    "used_on": [
     "2026-10-30",
     "2026-11-18",
@@ -606,7 +606,8 @@
    "use": true,
    "used_on": [
     "2026-11-14",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-28"
    ]
   },
   {
@@ -3118,7 +3119,8 @@
    "use": true,
    "used_on": [
     "2026-11-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-28"
    ]
   },
   {
@@ -7185,7 +7187,8 @@
    "use": true,
    "used_on": [
     "2026-11-27",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-28"
    ]
   },
   {

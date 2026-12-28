@@ -1,0 +1,138 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL INVESTOR GUIDE",
+   "badge": "5 steps",
+   "icons": [
+    "file",
+    "percent",
+    "building",
+    "clock",
+    "check"
+   ],
+   "title": "July 1 leases in Laval: your rent notice, step by step",
+   "sub": "The TAL's new rules, plus Laval's 2027 tax bill.",
+   "photo": {
+    "file": "photos/c-31109995-902cf5f899.jpg",
+    "credit": "Île Paton, Chomedey · Photo: Laurent Bélanger, CC BY-SA 3.0, via Wikimedia Commons",
+    "position": "center 40%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Send notice by March 31",
+   "numeral": "01",
+   "photo": {
+    "file": "photos/c-168310761-32fae68b6c.jpg",
+    "credit": "Pont-Viau from the Viau Bridge · Photo: Natthager, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 40%"
+   },
+   "body": "Lease renewing **July 1**? Send written notice 3 to 6 months ahead, from **Jan. 1**. Miss it: same terms.",
+   "source": "Per Québec.ca, Dec 2025, and Éducaloi, April 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "STEP 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "The base: a 3-year CPI average",
+   "numeral": "02",
+   "banner": {
+    "icon": "percent",
+    "text": "2026 base percentage: 3.1%"
+   },
+   "body": "Since **Jan. 1, 2026**, the TAL indexes rent to Québec's 3-year CPI average. Watch for the 2027 figure.",
+   "source": "Per TAL, Dec 2025 and Jan 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Rent now uses 5 criteria",
+   "numeral": "03",
+   "chips": [
+    {
+     "icon": "percent",
+     "label": "CPI average"
+    },
+    {
+     "icon": "building",
+     "label": "Taxes"
+    },
+    {
+     "icon": "shield",
+     "label": "Insurance"
+    },
+    {
+     "icon": "hammer",
+     "label": "Major work"
+    },
+    {
+     "icon": "star",
+     "label": "New services"
+    }
+   ],
+   "body": "Taxes and insurance count only for the part that rises faster than the base. Major work uses a **5%** rate.",
+   "source": "Per TAL, Dec 2025, and Éducaloi, April 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Check Laval's 2027 tax bill",
+   "numeral": "04",
+   "photo": {
+    "file": "photos/c-22060952-3374747920.jpg",
+    "credit": "Laval City Hall, Chomedey · Photo: Bull-Doser at English Wikipedia, Public domain, via Wikimedia Commons",
+    "position": "center 60%"
+   },
+   "body": "Average house: **+4.3%**. Condo: **+4.2%**. Compare your building's increase to the base; only the part above can count.",
+   "source": "Per Noovo, Dec 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "STEP 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Tenant gets 1 month to answer",
+   "numeral": "05",
+   "timeline": [
+    "Notice sent",
+    "Tenant has a month",
+    "You have a month"
+   ],
+   "body": "Silence means yes. After a refusal, no TAL filing within a month? The lease renews at the same rent.",
+   "source": "Per TAL, Dec 2025"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Own a Laval rental? Let's go over it.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for renewal season"
+  }
+ ]
+}
