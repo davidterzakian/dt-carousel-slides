@@ -4798,7 +4798,8 @@
    "use": true,
    "used_on": [
     "2026-11-09",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-29"
    ]
   },
   {
@@ -6382,7 +6383,9 @@
    "attribution_required": true,
    "reviewed": false,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "c-58599396",
@@ -6429,7 +6432,7 @@
    "credit": "Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
    "attribution_required": true,
    "reviewed": false,
-   "use": true,
+   "use": false,
    "used_on": []
   },
   {
@@ -6453,7 +6456,9 @@
    "attribution_required": true,
    "reviewed": false,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-29"
+   ]
   },
   {
    "id": "c-71290749",

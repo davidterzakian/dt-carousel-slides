@@ -1,0 +1,140 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL BUYER GUIDE",
+   "badge": "5 facts",
+   "icons": [
+    "home",
+    "percent",
+    "clock",
+    "key",
+    "check"
+   ],
+   "title": "New FHSA room on Jan. 1: 5 facts for Laval buyers",
+   "sub": "Saving for a first home in Laval? Here's how it works.",
+   "photo": {
+    "file": "photos/c-55294209-e38b6cce5a.jpg",
+    "credit": "Centre de la nature, Duvernay · Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
+    "position": "center 50%"
+   }
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Who can open an FHSA",
+   "numeral": "01",
+   "photo": {
+    "file": "photos/c-131500343-c2863bed0e.jpg",
+    "credit": "Boul. René-Laennec, Laval · Photo: Veillg1, CC BY-SA 4.0, via Wikimedia Commons",
+    "position": "center 45%"
+   },
+   "body": "Adult Canadian residents who didn't live in a home they or their spouse owned this year or the **prior 4**.",
+   "source": "Per Canada Revenue Agency, Feb. 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "$8,000 a year, $40,000 total",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "zap",
+     "title": "$8,000 a year",
+     "sub": "From the year you open it"
+    },
+    {
+     "icon": "check",
+     "title": "$40,000 max",
+     "sub": "Lifetime limit"
+    },
+    {
+     "icon": "clock",
+     "title": "Carry $8,000",
+     "sub": "Unused room, next year"
+    }
+   ],
+   "body": "Room starts the year you open your **first** FHSA. Opening a second account adds no extra room.",
+   "source": "Per Canada Revenue Agency, July 2025 and Sept. 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "FACT 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "It runs on the calendar year",
+   "numeral": "03",
+   "banner": {
+    "icon": "clock",
+    "text": "No 60-day window like an RRSP"
+   },
+   "body": "To deduct a contribution for 2026, it must be in by **Dec. 31**. Your 2027 room starts **Jan. 1**.",
+   "source": "Per AMF and Canada Revenue Agency, 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "You can pair it with the HBP",
+   "numeral": "04",
+   "cards": [
+    {
+     "icon": "home",
+     "title": "FHSA",
+     "sub": "Tax-free if it qualifies"
+    },
+    {
+     "icon": "key",
+     "title": "HBP: $60,000",
+     "sub": "From your RRSP, paid back"
+    }
+   ],
+   "body": "Both can go to the same home if you meet each plan's rules. HBP repayments are deferred for 2026–2028 withdrawals.",
+   "source": "Per Canada Revenue Agency, Feb. 2026"
+  },
+  {
+   "type": "point",
+   "theme": "white",
+   "kicker": "FACT 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "What $40,000 means in Laval",
+   "numeral": "05",
+   "photo": {
+    "file": "photos/c-53853306-4864ea6bf3.jpg",
+    "credit": "Centre de la nature, Duvernay · Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
+    "position": "center 50%"
+   },
+   "body": "Condo median: **$464,000** in Duvernay, **$428,349** across Laval. $40,000 is about **9%** of either.",
+   "source": "Per Centris, last 4 quarters to Q3 2026"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Planning a first Laval home? Let's talk.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for your 2027 plan"
+  }
+ ]
+}
