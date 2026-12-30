@@ -349,7 +349,9 @@
    "attribution_required": true,
    "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "c-27670567",
@@ -373,7 +375,8 @@
    "reviewed": true,
    "use": true,
    "used_on": [
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-30"
    ]
   },
   {
@@ -1838,7 +1841,9 @@
    "attribution_required": true,
    "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2026-12-30"
+   ]
   },
   {
    "id": "c-21598752",
@@ -7766,8 +7771,8 @@
    "source_page": "https://commons.wikimedia.org/wiki/File:Ducks_@_Rivi%C3%A8re_des_Prairies_@_Parc_Gagn%C3%A9_@_Laval_(30466831491).jpg",
    "credit": "Photo: Guilhem Vellut from Annecy, France, CC BY 2.0, via Wikimedia Commons",
    "attribution_required": true,
-   "reviewed": false,
-   "use": true,
+   "reviewed": true,
+   "use": false,
    "used_on": []
   },
   {
