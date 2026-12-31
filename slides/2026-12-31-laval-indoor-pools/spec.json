@@ -1,0 +1,23 @@
+{"slides":[
+{"type":"cover","theme":"white","kicker":"LAVAL RELOCATION GUIDE","badge":"4 pools","icons":["waves","pin","clock","sun","star"],
+ "title":"New to Laval? 4 places to swim indoors.","sub":"From Chomedey to Sainte-Rose, where to swim this winter.",
+ "photo":{"file":"photos/c-54594127-d5114805c2.jpg","credit":"Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons","position":"center 55%"}},
+{"type":"point","theme":"white","kicker":"TIP 1 OF 5","step":1,"steps":5,"title":"The big one: Complexe aquatique","numeral":"01",
+ "cards":[{"icon":"pin","title":"Chomedey","sub":"Av. Terry-Fox"},{"icon":"waves","title":"3 pools","sub":"Recreational, sports, diving"},{"icon":"clock","title":"Open daily","sub":"Weekdays 6 a.m. to 10 p.m."}],
+ "body":"Free swim, lap lanes and **free parking**. Weekends run 8 a.m. to 6 p.m.","source":"Per Ville de Laval, Sept. 2026"},
+{"type":"point","theme":"blue","kicker":"TIP 2 OF 5","step":2,"steps":5,"title":"Residents pay a third of the price","numeral":"02",
+ "bars":{"icon":"trend-up","label":"ADULT FREE SWIM · 2026","rows":[{"label":"Laval resident","value":"$4","pct":0.33},{"label":"Non-resident","value":"$12","pct":1.0}]},
+ "body":"Kids 6 and under swim **free** if you live in Laval. 2027 rates may change, so check first.","source":"Per Ville de Laval bylaw L-13235, 2026 rates"},
+{"type":"point","theme":"white","kicker":"TIP 3 OF 5","step":3,"steps":5,"title":"Two city pools closer to home","numeral":"03",
+ "cards":[{"icon":"pin","title":"Duvernay","sub":"Piscine Vanier"},{"icon":"pin","title":"Sainte-Rose","sub":"Piscine Honoré-Mercier"}],
+ "body":"Both are **indoor** city pools. Honoré-Mercier adds free swim and a wading pool.","source":"Per Ville de Laval, 2025–2026"},
+{"type":"point","theme":"white","kicker":"TIP 4 OF 5","step":4,"steps":5,"title":"A school pool with evening hours","numeral":"04",
+ "banner":{"icon":"clock","text":"Weekday evenings + weekends"},
+ "body":"Centre sportif **Josée-Faucher**, 125A boul. des Prairies, Laval-des-Rapides. Free swim plus a lap lane.","source":"Per Ville de Laval, March 2026"},
+{"type":"point","theme":"white","kicker":"TIP 5 OF 5","step":5,"steps":5,"title":"Pack these before you go","numeral":"05",
+ "chips":[{"icon":"check","label":"Swim cap"},{"icon":"key","label":"Padlock"},{"icon":"clock","label":"Check hours"}],
+ "body":"Vanier, Honoré-Mercier and Josée-Faucher require a **swim cap**. At the Complexe, lockers need your own padlock.","source":"Per Ville de Laval, 2025–2026"},
+{"type":"cta","kicker":"YOUR NEXT STEP","title":"Moving to Laval? Let's find your sector.",
+ "lines":[{"icon":"message","text":"Message me here, or email"},{"icon":"mail","text":"davidterzakian@gmail.com","bold":true}],
+ "tagline":"Let's break this down together. No rush.","save":"Save this for your move"}
+]}
