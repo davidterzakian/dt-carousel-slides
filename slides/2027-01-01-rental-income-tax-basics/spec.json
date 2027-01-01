@@ -1,0 +1,151 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "theme": "white",
+   "kicker": "LAVAL INVESTOR GUIDE",
+   "badge": "5 basics",
+   "icons": [
+    "file",
+    "home",
+    "hammer",
+    "percent",
+    "search"
+   ],
+   "title": "Own a Laval rental? 5 tax basics before you file.",
+   "sub": "How rental income works at tax time. Your accountant has the final word.",
+   "photo": {
+    "file": "photos/c-49970808-4ad80b26c7.jpg",
+    "credit": "Photo: Richard Mc Neil, CC BY 3.0, via Wikimedia Commons",
+    "position": "center 45%"
+   }
+  },
+  {
+   "type": "point",
+   "kicker": "BASIC 1 OF 5",
+   "step": 1,
+   "steps": 5,
+   "title": "Two returns, two rental forms",
+   "numeral": "01",
+   "cards": [
+    {
+     "icon": "file",
+     "title": "Federal",
+     "sub": "Form T776"
+    },
+    {
+     "icon": "file",
+     "title": "Québec",
+     "sub": "Form TP-128-V"
+    }
+   ],
+   "body": "Québec landlords report rental income **twice**: to the CRA and to Revenu Québec, co-owners included.",
+   "source": "Per CRA T4036 (Mar 2026), Revenu Québec (Jan 2026)"
+  },
+  {
+   "type": "point",
+   "kicker": "BASIC 2 OF 5",
+   "step": 2,
+   "steps": 5,
+   "title": "Repair or improvement?",
+   "numeral": "02",
+   "cards": [
+    {
+     "icon": "hammer",
+     "title": "Repair",
+     "sub": "Usually deducted this year"
+    },
+    {
+     "icon": "expand",
+     "title": "Improvement",
+     "sub": "Spread over several years"
+    }
+   ],
+   "body": "Replacing a broken part is usually a current expense. Making it better than original, or adding a garage, is capital.",
+   "source": "Per CRA T4036 (Mar 2026) and Revenu Québec, 2026"
+  },
+  {
+   "type": "point",
+   "kicker": "BASIC 3 OF 5",
+   "step": 3,
+   "steps": 5,
+   "title": "Live in one of the units?",
+   "numeral": "03",
+   "banner": {
+    "icon": "percent",
+    "text": "Rent 4 of 10 rooms = 40% of shared costs"
+   },
+   "body": "Own a Pont-Viau duplex and live upstairs? Split shared costs, like your **Laval tax bill**, by rooms or floor area.",
+   "source": "Per CRA T4036, March 2026"
+  },
+  {
+   "type": "point",
+   "theme": "blue",
+   "kicker": "BASIC 4 OF 5",
+   "step": 4,
+   "steps": 5,
+   "title": "Depreciation (CCA) has limits",
+   "numeral": "04",
+   "chips": [
+    {
+     "icon": "check",
+     "label": "Optional"
+    },
+    {
+     "icon": "building",
+     "label": "4%/yr, class 1"
+    },
+    {
+     "icon": "leaf",
+     "label": "Land excluded"
+    },
+    {
+     "icon": "shield",
+     "label": "No rental loss"
+    }
+   ],
+   "body": "You choose how much to claim each year, but CCA **can't create or increase** a rental loss.",
+   "source": "Per CRA T4036 (Mar 2026) and CORPIQ, June 2026"
+  },
+  {
+   "type": "point",
+   "kicker": "BASIC 5 OF 5",
+   "step": 5,
+   "steps": 5,
+   "title": "Québec asks who did the work",
+   "numeral": "05",
+   "cards": [
+    {
+     "icon": "file",
+     "title": "Québec form",
+     "sub": "TP-1086.R.23.12-V"
+    },
+    {
+     "icon": "clock",
+     "title": "Keep records",
+     "sub": "6 years, per the CRA"
+    }
+   ],
+   "body": "Renovating a Chomedey triplex? List who did the work with your Québec return. Keep every receipt.",
+   "source": "Per Revenu Québec and CRA T4036 (Mar 2026)"
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR NEXT STEP",
+   "title": "Own a Laval plex? Let's talk it through.",
+   "lines": [
+    {
+     "icon": "message",
+     "text": "Message me here, or email"
+    },
+    {
+     "icon": "mail",
+     "text": "davidterzakian@gmail.com",
+     "bold": true
+    }
+   ],
+   "tagline": "Let's break this down together. No rush.",
+   "save": "Save this for tax season"
+  }
+ ]
+}
