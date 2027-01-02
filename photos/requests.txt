@@ -164,3 +164,6 @@ Laval swimming pool indoor
 Laval immeuble résidentiel plex
 Pont-Viau Laval rue résidentielle
 Chomedey Laval rue résidentielle
+Laval maison ancienne extérieur
+Sainte-Dorothée Laval rue résidentielle
+Île Bigras Laval maisons

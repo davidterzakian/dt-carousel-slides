@@ -1167,7 +1167,9 @@
    "attribution_required": true,
    "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "c-47810176",
@@ -2927,9 +2929,11 @@
    "source_page": "https://commons.wikimedia.org/wiki/File:Bigras-ile-REM.jpg",
    "credit": "Photo: Mtlfiredude, CC BY 4.0, via Wikimedia Commons",
    "attribution_required": true,
-   "reviewed": false,
+   "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "c-145732518",
@@ -3000,9 +3004,11 @@
    "source_page": "https://commons.wikimedia.org/wiki/File:Pont_ferroviaire_de_l%27%C3%AEle_Bigras.jpg",
    "credit": "Photo: Parcours riverain Montréal, CC BY 2.0, via Wikimedia Commons",
    "attribution_required": true,
-   "reviewed": false,
+   "reviewed": true,
    "use": true,
-   "used_on": []
+   "used_on": [
+    "2027-01-02"
+   ]
   },
   {
    "id": "c-146610706",
